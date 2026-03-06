@@ -50,7 +50,7 @@
 #' # 0.10000000 -0.03939394 -0.05387755 
 #'
 #' @export
-addModuleScore_test <- function(
+addModuleScore <- function(
   ArchRProj = NULL,
   useMatrix = NULL,
   name = "Module",
