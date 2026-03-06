@@ -531,7 +531,7 @@ addGeneIntegrationMatrix <- function(
 
     if(addToArrow){
       .logDiffTime(sprintf("%s Seurat TransferData GeneMatrix", prefix), tstart, verbose = verbose, logFile = logFile)
-      transferParams$refdata <- GetAssayData(subRNA, assay = "RNA", slot = "data")
+      transferParams$refdata <- GetAssayData(subRNA, assay = "RNA", layer = "data")
       gc()
       matchedRNA <- do.call(Seurat::TransferData, transferParams)
       matchedRNA <- matchedRNA@data
